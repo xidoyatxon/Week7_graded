@@ -1,0 +1,10 @@
+package src;
+
+public class FlightSeat extends Seat {
+
+    private double fare;
+
+    public double getFare() {
+        return fare;
+    }
+}
